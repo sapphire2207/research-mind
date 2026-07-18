@@ -1,0 +1,43 @@
+# Core LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+
+# Mistral AI
+mistralai
+
+# Tavily Search Tool
+tavily-python
+
+# Web scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment variables
+python-dotenv
+
+# Async support
+aiohttp
+
+# Data handling
+pandas
+
+# Token counting / text utils
+tiktoken
+
+# Logging / debugging
+rich
+
+# Retry + robustness
+tenacity
+
+# Fast JSON serialization
+orjson
+
+# Data validation / typing
+pydantic
+
+# Optional HTML parser
+html5lib
